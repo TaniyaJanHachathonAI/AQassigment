@@ -1,0 +1,29 @@
+{
+  "tasks": [
+    {
+      "taskId": "add-small",
+      "title": "Addition check",
+      "description": "Verify that the sum of two numbers is shown correctly.",
+      "a": 7,
+      "b": 5,
+      "operation": "add"
+    },
+    {
+      "taskId": "multiply-medium",
+      "title": "Multiplication check",
+      "description": "Confirm that the product of two numbers is displayed correctly.",
+      "a": 4,
+      "b": 6,
+      "operation": "multiply"
+    },
+    {
+      "taskId": "add-random",
+      "title": "Random addition",
+      "description": "Check that a random addition has the correct result.",
+      "a": 13,
+      "b": 29,
+      "operation": "add"
+    }
+  ]
+}
+

@@ -1,0 +1,133 @@
+{
+  "sessions": [
+    {
+      "sessionAlias": "qaChaosSessionA",
+      "tenantId": "tenant-a",
+      "channels": ["web", "mobile", "kiosk"],
+      "categories": [
+        {
+          "categoryId": "cat-sneakers",
+          "displayName": "Sneakers & Trainers",
+          "products": [
+            {
+              "productId": "sku-snkr-001",
+              "variantSalt": "A1",
+              "name": "Phantom Runner",
+              "price": 89.99,
+              "colors": ["black", "white", "neon"],
+              "sizes": ["7", "8", "9", "10"],
+              "tags": ["running", "men", "new"],
+              "media": {
+                "primary": "https://dummyimage.com/400x300/000/fff&text=Phantom",
+                "iframes": [
+                  {
+                    "frameId": "frame-top-snkr-001",
+                    "trackingKey": "plp-top",
+                    "depth": 1
+                  },
+                  {
+                    "frameId": "frame-deep-snkr-001",
+                    "trackingKey": "pdp-gallery",
+                    "depth": 3
+                  }
+                ]
+              }
+            },
+            {
+              "productId": "sku-snkr-002",
+              "variantSalt": "B9",
+              "name": "Quantum Street",
+              "price": 129.5,
+              "colors": ["red", "blue"],
+              "sizes": ["6", "7", "8", "9", "10", "11"],
+              "tags": ["street", "unisex"],
+              "media": {
+                "primary": "https://dummyimage.com/400x300/111/eee&text=Quantum",
+                "iframes": [
+                  {
+                    "frameId": "frame-top-snkr-002",
+                    "trackingKey": "plp-top",
+                    "depth": 2
+                  },
+                  {
+                    "frameId": "frame-deep-snkr-002",
+                    "trackingKey": "pdp-hero",
+                    "depth": 4
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "categoryId": "cat-hoodies",
+          "displayName": "Hoodies & Sweatshirts",
+          "products": [
+            {
+              "productId": "sku-hdy-101",
+              "variantSalt": "C3",
+              "name": "Cloudline Hoodie",
+              "price": 59.0,
+              "colors": ["gray", "navy"],
+              "sizes": ["S", "M", "L", "XL"],
+              "tags": ["casual", "unisex", "bestseller"],
+              "media": {
+                "primary": "https://dummyimage.com/400x300/222/ddd&text=Cloudline",
+                "iframes": [
+                  {
+                    "frameId": "frame-top-hdy-101",
+                    "trackingKey": "plp-top",
+                    "depth": 1
+                  },
+                  {
+                    "frameId": "frame-deep-hdy-101",
+                    "trackingKey": "pdp-hero",
+                    "depth": 5
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sessionAlias": "qaChaosSessionB",
+      "tenantId": "tenant-b",
+      "channels": ["web"],
+      "categories": [
+        {
+          "categoryId": "cat-random",
+          "displayName": "Mystery Deals",
+          "products": [
+            {
+              "productId": "sku-myst-777",
+              "variantSalt": "R7",
+              "name": "Mystery Box",
+              "price": 42.42,
+              "colors": ["??"],
+              "sizes": ["ONE"],
+              "tags": ["random", "limited"],
+              "media": {
+                "primary": "https://dummyimage.com/400x300/333/ccc&text=Mystery",
+                "iframes": [
+                  {
+                    "frameId": "frame-top-myst-777",
+                    "trackingKey": "plp-top",
+                    "depth": 2
+                  },
+                  {
+                    "frameId": "frame-deep-myst-777",
+                    "trackingKey": "pdp-random",
+                    "depth": 6
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+

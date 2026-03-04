@@ -1,0 +1,23 @@
+{
+  "productSnippets": [
+    {
+      "snippetId": "mini-sneaker",
+      "name": "Mini Phantom Sneaker",
+      "price": 49.99,
+      "label": "Limited iframe edition"
+    },
+    {
+      "snippetId": "mini-hoodie",
+      "name": "Micro Cloud Hoodie",
+      "price": 39.5,
+      "label": "Iframe only drop"
+    },
+    {
+      "snippetId": "mini-mystery",
+      "name": "Iframe Mystery Item",
+      "price": 21.0,
+      "label": "Random QA challenge"
+    }
+  ]
+}
+
